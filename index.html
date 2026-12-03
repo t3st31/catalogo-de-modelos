@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore e compare modelos de IA em um catálogo claro e independente.">
+  <title>Modelos.dev — Explore modelos de IA</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .reading-progress{position:fixed;z-index:100;top:0;left:0;width:100%;height:4px;appearance:none;border:0;background:transparent;pointer-events:none}.reading-progress::-webkit-progress-bar{background:transparent}.reading-progress::-webkit-progress-value{background:#ed526b}.reading-progress::-moz-progress-bar{background:#ed526b}
+    .chapter-nav{position:sticky;top:16px;float:right;width:150px;margin:32px max(16px,calc((100vw - 1500px)/2)) 0 0;z-index:3;border-left:1px solid #766355;padding:10px 0 10px 16px;color:#d6caba;font-size:13px}.chapter-nav strong{display:block;color:#ff9cab;font:700 12px Barlow Condensed,sans-serif;letter-spacing:2px;text-transform:uppercase;margin-bottom:8px}.chapter-nav a{display:block;padding:8px 0;text-decoration:underline;text-underline-offset:4px}.chapter-nav a:hover{color:#ff9cab}
+    .editorial-section{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);align-items:center;padding:76px 0;border-top:1px solid #766355}.editorial-section:nth-of-type(even) .editorial-image{order:2}.editorial-image{margin:0;min-width:0}.editorial-image img{display:block;width:100%;height:auto;min-height:180px;object-fit:cover;background:#211d1a}.editorial-image figcaption{margin-top:10px;color:#bcb1a2;font-size:12px;letter-spacing:.04em}.editorial-copy{max-width:530px}.editorial-copy h2{font:600 clamp(34px,4vw,56px)/1.05 'Cormorant Garamond',Georgia,serif;margin:14px 0 20px;color:#f0e8dc}.editorial-copy p{font-size:16px;line-height:1.75;color:#d8cebf}.editorial-copy a{color:#ff9cab;text-decoration:underline;text-underline-offset:4px}.editorial-divider{display:flex;align-items:center;gap:16px;color:#ff9cab;font:700 12px Barlow Condensed,sans-serif;letter-spacing:2px}.editorial-divider::after{content:'';height:1px;background:#766355;flex:1}
+    .ink-scroll{position:relative;margin-top:30px;margin-bottom:76px;padding:clamp(28px,5vw,72px);overflow:hidden;color:#30251e;background:#eadcc0;border:1px solid #a89577;box-shadow:inset 0 0 65px #967d5933,0 18px 45px #0004}.ink-scroll-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(240px,.8fr);gap:clamp(28px,5vw,70px);align-items:start}.ink-scroll .ink-kicker{font:700 12px Barlow Condensed,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#7d493f}.ink-scroll h2{font:600 clamp(34px,4vw,56px)/1.05 'Cormorant Garamond',Georgia,serif;margin:15px 0 22px;color:#30251e}.ink-scroll p,.ink-scroll li{line-height:1.7}.ink-scroll ul{padding-left:20px}.ink-scroll a{color:#702f36;text-decoration:underline;text-underline-offset:4px}.ink-scroll-art{display:flex;align-items:center;gap:12px;border-bottom:1px solid #9c896e;padding-bottom:20px}.ink-scroll-art img:first-child{width:65%;height:auto}.ink-scroll-art img:last-child{width:32%;height:auto}.ink-faq h3{font:600 29px 'Cormorant Garamond',Georgia,serif;margin:24px 0 10px}.ink-faq details{border-top:1px solid #aa977d;padding:15px 0}.ink-faq details:last-child{border-bottom:1px solid #aa977d}.ink-faq summary{cursor:pointer;font-weight:700;line-height:1.4}.ink-faq summary:focus-visible{outline:3px solid #702f36;outline-offset:4px}.ink-faq details p{margin-bottom:0}@media(max-width:700px){.ink-scroll-grid{grid-template-columns:1fr}.ink-scroll{margin-bottom:48px}.ink-scroll-art img:first-child{max-width:270px}.ink-scroll-art img:last-child{max-width:130px}}
+    @media(max-width:1500px){.chapter-nav{position:static;float:none;width:min(1200px,calc(100% - 64px));margin:24px auto 0;border-left:0;border-top:1px solid #766355;display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px;padding:10px 0}.chapter-nav strong{margin:0}.chapter-nav a{padding:10px 0}}
+    @media(max-width:700px){.chapter-nav{width:calc(100% - 32px);gap:0 18px}.editorial-section{grid-template-columns:1fr;padding:48px 0}.editorial-section:nth-of-type(even) .editorial-image{order:0}}
+  </style>
+</head>
+<body>
+  <progress class="reading-progress" max="100" value="0" aria-label="Progresso de leitura da página"></progress>
+  <!-- Contrato de integração: IDs em kebab-case; controles usam valores estáveis em inglês.
+       Os IDs search, provider-filter, uncensored-filter, sort, results, status, result-count e reload correspondem ao contrato de app.js. -->
+  <header class="topbar">
+    <div class="shell nav">
+      <a class="brand" href="#inicio" aria-label="Modelos.dev, início"><span class="brand-mark">M<span>✳</span></span><span>modelos<span class="brand-dot">.</span>dev</span></a>
+      <nav aria-label="Navegação principal"><a class="active" href="#catalogo">Catálogo</a><a href="#sobre">Sobre os dados</a></nav>
+      <a class="source-link" href="https://models.dev/" target="_blank" rel="noopener noreferrer">Fonte dos dados <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <nav class="chapter-nav" aria-label="Capítulos da página"><strong>Índice</strong><a href="#guia">01 / Guia</a><a href="#catalogo">02 / Catálogo</a><a href="#sobre">03 / Sobre os dados</a></nav>
+  <main id="inicio">
+    <section class="hero shell">
+      <div class="hero-media" aria-hidden="true">
+        <video id="hero-video" class="hero-video" autoplay muted loop playsinline preload="none" poster="assets/cheapllm/spire-night.webp"></video>
+      </div>
+      <div class="hero-copy"><div class="eyebrow"><span class="status-dot"></span> O UNIVERSO DE IA, EM UM SÓ LUGAR</div>
+        <h1>Encontre o modelo<br><em>certo para você.</em></h1>
+        <p>Explore, compare e descubra modelos de inteligência artificial com mais clareza. Menos pesquisa, melhores escolhas.</p>
+        <a class="hero-cta" href="#catalogo">Explorar catálogo <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orb"><span>✳</span></div><span class="art-label art-top">INTELIGÊNCIA<br>SEM FRONTEIRAS <b>↗</b></span><span class="art-label art-bottom">FEITO PARA<br>DESCOBRIR <b>✳</b></span><i class="spark spark-one">✦</i><i class="spark spark-two">✳</i></div>
+    </section>
+    <section class="metrics shell" aria-label="Resumo do catálogo">
+      <div class="metric"><span class="metric-icon">◈</span><div><strong id="total-models">—</strong><span>Modelos disponíveis</span></div></div>
+      <div class="metric"><span class="metric-icon">◉</span><div><strong id="total-providers">—</strong><span>Provedores</span></div></div>
+      <div class="metric"><span class="metric-icon">✳</span><div><strong id="possible-uncensored-count">—</strong><span>Possíveis sem censura</span></div></div>
+      <div class="metric metric-update"><span class="metric-icon">↗</span><div><strong id="last-updated">—</strong><span>Consulta realizada em</span></div></div>
+    </section>
+    <section class="editorial-section shell" id="guia" aria-labelledby="guia-title">
+      <figure class="editorial-image"><img src="assets/cheapllm/pipes.webp" alt="Ilustração de tubulações interligadas" loading="lazy"><figcaption>01 / Um caminho para a comparação</figcaption></figure>
+      <div class="editorial-copy"><div class="editorial-divider">GUIA DE LEITURA / 01</div><h2 id="guia-title">Comece pela sua tarefa.</h2><p>Antes de comparar nomes, defina o que você quer fazer: escrever, programar, resumir ou analisar informações. A escolha depende também do tamanho do contexto necessário e dos recursos oferecidos pelo provedor.</p><p>Use a busca para encontrar um modelo ou provedor e combine os filtros para reduzir a lista. Abra a documentação da fonte para confirmar capacidades e condições de uso.</p><a href="#catalogo">Ir para o catálogo →</a></div>
+    </section>
+    <section class="catalog shell" id="catalogo" aria-labelledby="catalog-title">
+      <div class="section-heading"><div><span class="overline">DESCUBRA SEU PRÓXIMO MODELO</span><h2 id="catalog-title">Explore o catálogo<span>.</span></h2><p>As informações que importam, lado a lado.</p></div><span class="catalog-badge"><span class="status-dot"></span> DADOS DO MODELS.DEV</span></div>
+      <div class="filter-panel">
+        <div class="filter-top"><div><h3>Encontre seu modelo</h3><p>Refine os resultados para o que você precisa.</p></div><span class="filter-icon" aria-hidden="true">⚑</span></div>
+        <div class="filters">
+          <div class="field search-field"><label for="search">Buscar modelo</label><div class="input-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Nome, modelo ou provedor..." autocomplete="off"></div></div>
+          <div class="field"><label for="uncensored-filter">Categoria</label><select id="uncensored-filter"><option value="possible" selected>Possíveis sem censura</option><option value="all">Todos os modelos</option><option value="unknown">Sem indício no nome</option></select></div>
+          <div class="field"><label for="provider-filter">Provedor</label><select id="provider-filter"><option value="all">Todos os provedores</option></select></div>
+          <div class="field"><label for="sort">Ordenar por</label><select id="sort" aria-describedby="sort-explanation"><option value="name">Nome</option><option value="combined-asc" selected>Entrada + saída: menor preço</option><option value="combined-desc">Entrada + saída: maior preço</option><option value="input-asc">Entrada: menor preço</option><option value="input-desc">Entrada: maior preço</option><option value="output-asc">Saída: menor preço</option><option value="output-desc">Saída: maior preço</option></select><small id="sort-explanation">Entrada + saída soma os preços de 1 milhão de tokens de entrada e 1 milhão de tokens de saída.</small></div>
+        </div>
+      </div>
+      <div class="results-heading"><div><h3>Todos os modelos <span id="result-count">—</span></h3><p>Compare e encontre o seu próximo favorito.</p></div><span class="view-label">VISÃO EM CARDS <span>▦</span></span></div>
+      <div class="integration-note" role="status" aria-live="polite"><span class="note-icon">i</span><div><strong>Status do catálogo</strong><p id="status">Aguardando carregamento do catálogo.</p><button id="reload" class="retry" type="button">Atualizar catálogo ↗</button></div></div>
+      <div id="results" class="model-grid" aria-live="polite"></div>
+      <template id="model-card-template"><article class="model-card"><div class="card-top"><span class="card-provider" data-field="provider"></span><span class="card-arrow" aria-hidden="true">↗</span></div><h4 data-field="name"></h4><p class="card-id" data-field="id"></p><div class="card-tags" data-field="tags"></div><div class="card-prices"><div><span>ENTRADA / 1M TOKENS</span><strong data-field="input-price">—</strong></div><div><span>SAÍDA / 1M TOKENS</span><strong data-field="output-price">—</strong></div></div></article></template>
+    </section>
+    <section class="editorial-section shell" aria-labelledby="comparar-title">
+      <figure class="editorial-image"><img src="assets/cheapllm/wren.webp" alt="Ilustração de uma inventora" loading="lazy"><figcaption>02 / Compare com contexto</figcaption></figure>
+      <div class="editorial-copy"><div class="editorial-divider">COMPARAÇÃO / 02</div><h2 id="comparar-title">Preço é só parte da história.</h2><p>Os cartões apresentam preços de entrada e de saída por milhão de tokens quando disponíveis. A ordenação combinada soma essas duas referências na mesma quantidade; o custo real depende da proporção de entrada e saída da sua aplicação.</p><p>Confira também limites, modalidades, latência e condições na documentação do provedor. Dados ausentes não significam custo zero.</p></div>
+    </section>
+    <section class="editorial-section shell" aria-labelledby="escolha-title">
+      <figure class="editorial-image"><img src="assets/cheapllm/stall.webp" alt="Ilustração de uma banca" loading="lazy"><figcaption>03 / Da pesquisa à escolha</figcaption></figure>
+      <div class="editorial-copy"><div class="editorial-divider">NA PRÁTICA / 03</div><h2 id="escolha-title">Teste antes de decidir.</h2><p>Separe alguns exemplos representativos do seu uso e compare as respostas com os mesmos critérios. Observe qualidade, tempo de resposta e custo, sem presumir que um único resultado represente todos os casos.</p><p>O catálogo é um ponto de partida: verifique preços, disponibilidade e políticas atuais diretamente na fonte antes de integrar um modelo.</p><a href="#sobre">Entenda os dados →</a></div>
+    </section>
+    <section class="ink-scroll shell" aria-labelledby="ink-scroll-title">
+      <div class="ink-scroll-grid">
+        <div>
+          <span class="ink-kicker">Notas de campo / Catálogo de modelos</span>
+          <h2 id="ink-scroll-title">Um mapa para explorar, não uma resposta pronta.</h2>
+          <p>O catálogo reúne dados do Models.dev para ajudar você a investigar opções e comparar referências de preço.</p>
+          <ul>
+            <li>Busque por nome, identificador, família ou provedor e combine os filtros de provedor e categoria.</li>
+            <li>Ordene por nome ou preço de entrada, saída e soma; navegue pelos resultados em páginas.</li>
+            <li>Veja os preços informados por milhão de tokens e consulte a documentação do provedor quando disponível.</li>
+          </ul>
+          <a href="#catalogo">Explorar o catálogo →</a>
+        </div>
+        <div>
+          <div class="ink-scroll-art" aria-hidden="true"><img src="assets/cheapllm/roller.webp" alt="" loading="lazy"><img src="assets/cheapllm/enso.webp" alt="" loading="lazy"></div>
+          <div class="ink-faq">
+            <h3>Perguntas frequentes</h3>
+            <details><summary>Como os preços são apresentados?</summary><p>Entrada e saída são exibidas separadamente por milhão de tokens, quando informadas. A ordenação combinada soma o preço de um milhão de tokens de cada tipo; não é uma estimativa da sua fatura. Preços ausentes não são zero, e valores por faixa podem variar.</p></details>
+            <details><summary>O que significa “possíveis sem censura”?</summary><p>É um indício baseado em palavras no nome ou identificador, não um teste nem uma garantia de comportamento. Pode haver falsos positivos e modelos não identificados; confira as políticas e a documentação do provedor.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="sobre" class="about shell"><div class="about-icon">✳</div><div><span class="overline">TRANSPARÊNCIA EM PRIMEIRO LUGAR</span><h2>Informação, não promessa<span>.</span></h2><p>“Possíveis sem censura” é apenas uma classificação indicativa, não uma garantia de ausência de filtros ou recusas. A busca usa indícios no nome ou identificador, como uncensored, unfiltered, unrestricted, decensored, no-filter, abliterated, dolphin e heretic; pode haver falsos positivos e modelos não identificados. O comportamento varia conforme o modelo, provedor e configuração. Preços e disponibilidade podem mudar; confirme sempre na fonte antes de decidir.</p><a href="https://models.dev/" target="_blank" rel="noopener noreferrer">Conheça a fonte original <span>↗</span></a></div></section>
+  </main>
+  <footer class="shell footer"><a class="brand footer-brand" href="#inicio"><span class="brand-mark">M<span>✳</span></span><span>modelos<span class="brand-dot">.</span>dev</span></a><p>Mais clareza para suas escolhas em IA.</p><span>UM CATÁLOGO PARA CURIOSOS ✳</span></footer>
+  <script>
+    // Não atribuir src antes de verificar preferências evita baixar o vídeo.
+    (() => {
+      const video = document.querySelector('.hero-video');
+      const motion = matchMedia('(prefers-reduced-motion: reduce)');
+      const data = matchMedia('(prefers-reduced-data: reduce)');
+      const connection = navigator.connection;
+      if (!video) return;
+      const isReduced = () => motion.matches || data.matches || Boolean(connection && connection.saveData);
+      const update = () => {
+        if (isReduced()) {
+          video.pause();
+          if (video.hasAttribute('src')) { video.removeAttribute('src'); video.load(); }
+          video.hidden = true;
+        } else {
+          video.hidden = false;
+          video.muted = true;
+          if (!video.hasAttribute('src')) video.src = 'assets/cheapllm/spire-32.webm';
+          video.play().catch(() => {}); // O poster permanece como fallback se o navegador bloquear a reprodução.
+        }
+      };
+      [motion, data].forEach(query => {
+        if (query.addEventListener) query.addEventListener('change', update);
+        else if (query.addListener) query.addListener(update);
+      });
+      if (connection && connection.addEventListener) connection.addEventListener('change', update);
+      update();
+    })();
+  </script>
+  <script defer src="app.js"></script>
+  <script defer src="motion.js"></script>
+</body>
+</html>
